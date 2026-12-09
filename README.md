@@ -1,10 +1,10 @@
 Hi, I'm Mathias Flores. This is my GitHub, where you'll find projects I've worked on.
 
-A few of the ones I'm most excited about are Hollow, Evidentia, and Mad.
+A few of the ones I'm most excited about are Hollow, Tender Alert, and Mad.
 
 Hollow is a collaborative workspace for people and AI agents to work together, inspired by GitHub and Google Docs. I started with a problem I've faced many times when working on projects with more than just myself: keeping conversations, ideas, and context connected across people. From there, it grew into a project where I've explored system design and written articles along the way. It's still in an early stage, and I'm currently looking for users to try it out. [Link]
 
-Evidentia was the first project that really pushed me to bring my best, eventually leading us to win first place at a hackathon organized by DSC PUCP and GDG Lima. The idea was simple, but there was a lot of thought behind it. Rather than focusing solely on the technical side, we started with a problem and a need, designed the product by asking the right questions, and continuously developed it around our Ideal Customer Profile (ICP).
+[Tender Alert](https://github.com/MBreadd/TenderAlert) was the first project that really pushed me to bring my best, eventually leading us to win first place at a hackathon organized by DSC PUCP and GDG Lima. The idea was simple, but there was a lot of thought behind it. Rather than focusing solely on the technical side, we started with a problem and a need, designed the product by asking the right questions, and continuously developed it around our Ideal Customer Profile (ICP).
 
 Mad is my software studio, based in Lima, Peru. Its [website](https://somosmad.com), was built to show what we do and make it easy for businesses to reach out. Behind it, we build custom solutions like websites, ERPs, CRMs, and AI agents. It started as a hobby with two friends and has grown into something much more serious, and along the way it has taught me skills I never expected to learn, like marketing, sales, and finance.
 
