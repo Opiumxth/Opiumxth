@@ -6,7 +6,7 @@ Hollow is a collaborative workspace for people and AI agents to work together, i
 
 [Tender Alert](https://github.com/MBreadd/TenderAlert) was the first project that really pushed me to bring my best, eventually leading us to win first place at a hackathon organized by DSC PUCP and GDG Lima. The idea was simple, but there was a lot of thought behind it. Rather than focusing solely on the technical side, we started with a problem and a need, designed the product by asking the right questions, and continuously developed it around our Ideal Customer Profile (ICP).
 
-Mad is my software studio, based in Lima, Peru. Its [website](https://somosmad.com), was built to show what we do and make it easy for businesses to reach out. Behind it, we build custom solutions like websites, ERPs, CRMs, and AI agents. It started as a hobby with two friends and has grown into something much more serious, and along the way it has taught me skills I never expected to learn, like marketing, sales, and finance.
+[Mad](https://somosmad.com) is my software studio, based in Lima, Peru. Its website, was built to show what we do and make it easy for businesses to reach out. Behind it, we build custom solutions like websites, ERPs, CRMs, and AI agents. It started as a hobby with two friends and has grown into something much more serious, and along the way it has taught me skills I never expected to learn, like marketing, sales, and finance.
 
 I've also led events at my university (UNMSM) and participated in various tech events. My interests aren't limited to technical roles; I'm also interested in roles that let me work across different areas and make an impact. I'm always looking to learn, contribute, and take on new challenges, and I'm currently open to internship opportunities.
 
